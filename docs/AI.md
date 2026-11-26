@@ -42,6 +42,8 @@
 - diffbot, <https://www.diffbot.com/>
     - Diffy Chat, <https://diffy.chat/>
     - GitHub, <https://github.com/diffbot>
+- Daobao, <https://www.doubao.com/>
+    - Chat, <https://www.doubao.com/chat/>
 - fast.ai, <https://github.com/fastai>
 - FlagAI-Open, <https://github.com/FlagAI-Open>
     - GitHub, <https://github.com/FlagAI-Open/OpenSeek>
